@@ -1,7 +1,6 @@
 ![Shrimping Simulator](cover.jpg)
 
-Run a shrimp trawler on a Louisiana bayou: leave the dock, tow your nets, sort the catch on deck and sell it. This is an early pre-alpha, so expect rough edges.
-
+Run a shrimp trawler on a Louisiana bayou. This is an early pre-alpha, i make no promises.I
 ## Play on Windows
 
 [**Download the installer**](https://github.com/Latticeworks1/shrimping-simulator/releases/latest/download/ShrimpingSimulator-Setup.exe) and double-click it. It needs no administrator password and puts a shortcut on your desktop.
