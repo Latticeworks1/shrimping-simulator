@@ -1,4 +1,4 @@
-![Shrimping Simulator](cover.jpg)
+![Shrimping Simulator](cover.svg)
 
 Run a shrimp trawler on a Louisiana bayou. This is an early pre-alpha, i make no promises.I
 ## Play on Windows
